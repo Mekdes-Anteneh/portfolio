@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import evangadiForumImage from './assets/evangadi-forum.png'
+import chatGptPlaceholderImage from './assets/chatgpt-project-placeholder.svg'
+import netflixPlaceholderImage from './assets/netflix-project-placeholder.svg'
 import './App.css'
 
 const navigationLinks = [
@@ -51,31 +53,36 @@ const projects = [
     mark: 'EF',
     title: 'AI-Powered Evangadi Forum',
     image: evangadiForumImage,
+    imageAlt: 'AI-Powered Evangadi Forum dashboard showing the home screen and discussion feed.',
     description:
       'An intelligent full-stack discussion platform where users can ask programming questions, share answers, and benefit from AI-assisted features.',
     technologies: ['React', 'Node.js', 'Express', 'MySQL', 'AI integration'],
-    githubUrl: null,
-    demoUrl: null,
+    githubUrl: 'https://github.com/Mekdes-Anteneh/-Evangadi-forum',
+    demoUrl: 'https://evangadi-forum-bay.vercel.app/',
   },
   {
     number: '02',
     mark: 'AI',
     title: 'ChatGPT Clone',
+    image: chatGptPlaceholderImage,
+    imageAlt: 'ChatGPT Clone placeholder preview showing a chat interface.',
     description:
       'An AI-powered conversational application inspired by ChatGPT, featuring an interactive chat interface and AI-generated responses.',
     technologies: ['React', 'JavaScript', 'Node.js', 'AI API integration'],
-    githubUrl: null,
-    demoUrl: null,
+    githubUrl: 'https://github.com/Mekdes-Anteneh/gpt-clone',
+    demoUrl: 'https://gpt-clone-lovat.vercel.app/',
   },
   {
     number: '03',
     mark: 'N',
     title: 'Netflix Clone',
+    image: netflixPlaceholderImage,
+    imageAlt: 'Netflix Clone placeholder preview showing a streaming-style movie browser.',
     description:
       'A responsive movie browsing application inspired by Netflix, featuring movie collections, content discovery, and a modern streaming-style interface.',
     technologies: ['React', 'JavaScript', 'API integration', 'CSS'],
-    githubUrl: null,
-    demoUrl: null,
+    githubUrl: 'https://github.com/Mekdes-Anteneh/NewNetflix',
+    demoUrl: 'https://newnetflix-phi.vercel.app/',
   },
 ]
 
@@ -841,6 +848,7 @@ function ProjectCard({
   description,
   technologies,
   image,
+  imageAlt,
   githubUrl,
   demoUrl,
 }) {
@@ -855,7 +863,7 @@ function ProjectCard({
           <img
             className="project-preview__image"
             src={image}
-            alt="AI-Powered Evangadi Forum dashboard showing the home screen and discussion feed."
+            alt={imageAlt}
           />
         ) : (
           <>
@@ -937,7 +945,7 @@ function Projects() {
           eyebrow="Featured Projects"
           title="Selected work"
           titleId="projects-title"
-          description="Full-stack and AI-enabled application projects. Repository, demo, and screenshot placeholders are clearly marked until the actual project links and images are available."
+          description="Full-stack and AI-enabled projects, with links to each live demo and source repository."
         />
         <div className="project-grid">
           {projects.map((project) => (

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="background" x1="1030" y1="0" x2="330" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#301014"/>
+      <stop offset=".48" stop-color="#151216"/>
+      <stop offset="1" stop-color="#090B0E"/>
+    </linearGradient>
+    <linearGradient id="feature" x1="0" y1="80" x2="800" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B84D4A" stop-opacity=".62"/>
+      <stop offset=".6" stop-color="#451B26" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#131215" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="poster1" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#C86D54"/>
+      <stop offset="1" stop-color="#362032"/>
+    </linearGradient>
+    <linearGradient id="poster2" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#678F91"/>
+      <stop offset="1" stop-color="#1D2638"/>
+    </linearGradient>
+    <linearGradient id="poster3" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#CC9B55"/>
+      <stop offset="1" stop-color="#47313A"/>
+    </linearGradient>
+    <linearGradient id="poster4" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#816A9C"/>
+      <stop offset="1" stop-color="#25243A"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1280v720H0z"/>
+  <path fill="url(#feature)" d="M0 0h950v570H0z"/>
+  <text x="54" y="66" fill="#F0444B" font-family="Arial, sans-serif" font-size="29" font-weight="700" letter-spacing="2">NETFLIX CLONE</text>
+  <text x="880" y="61" fill="#E5DFDF" font-family="Arial, sans-serif" font-size="13">Home</text>
+  <text x="955" y="61" fill="#AFA7A7" font-family="Arial, sans-serif" font-size="13">Series</text>
+  <text x="1026" y="61" fill="#AFA7A7" font-family="Arial, sans-serif" font-size="13">Movies</text>
+  <circle cx="1184" cy="55" r="16" fill="#F0444B" fill-opacity=".72"/>
+  <path d="M482 153c37-51 108-69 167-42 63 29 94 104 70 169-27 75-113 116-190 89-79-27-118-114-89-190" fill="#F6AA7D" fill-opacity=".55"/>
+  <path d="M490 179c44-46 114-53 164-16 46 33 60 96 32 145-32 58-105 81-165 52-67-31-94-109-64-173" fill="#362A39" fill-opacity=".86"/>
+  <path d="M547 175c20-22 52-29 79-16 30 14 44 49 32 80-13 33-50 52-84 42-38-11-59-49-48-86" fill="#D8A487" fill-opacity=".8"/>
+  <path d="m550 290 39-39 60 14 34 68-160 10z" fill="#C4524E" fill-opacity=".8"/>
+  <path d="M0 397c185-48 303-107 414-158 67-31 117-58 191-88l190 90v279H0z" fill="#090B0E" fill-opacity=".82"/>
+  <text x="56" y="317" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="12" letter-spacing="3">FEATURED TONIGHT</text>
+  <text x="53" y="365" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="37" font-weight="700">Beyond the Horizon</text>
+  <text x="56" y="402" fill="#D0C9C9" font-family="Arial, sans-serif" font-size="14">Adventure · Drama · 2025</text>
+  <text x="56" y="436" fill="#D0C9C9" font-family="Arial, sans-serif" font-size="13">Discover stories that take you somewhere new.</text>
+  <rect x="56" y="463" width="106" height="38" rx="5" fill="#F0444B"/>
+  <path d="M75 476v12l11-6z" fill="#FFFFFF"/>
+  <text x="96" y="487" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="13" font-weight="600">Play</text>
+  <rect x="0" y="526" width="1280" height="194" fill="#080A0D" fill-opacity=".8"/>
+  <text x="55" y="558" fill="#F4EEEE" font-family="Arial, sans-serif" font-size="17" font-weight="600">Popular this week</text>
+  <rect x="55" y="578" width="268" height="100" rx="7" fill="url(#poster1)"/>
+  <path d="M55 652c51-38 94-47 142-18 46 28 79 27 126-7v51H55z" fill="#251B27" fill-opacity=".75"/>
+  <circle cx="235" cy="613" r="24" fill="#F2B68B" fill-opacity=".75"/>
+  <text x="73" y="664" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="12" font-weight="600">The Last Ember</text>
+  <rect x="344" y="578" width="268" height="100" rx="7" fill="url(#poster2)"/>
+  <path d="M344 653c55-24 96-69 150-41 39 21 73 22 118-13v79H344z" fill="#17212A" fill-opacity=".8"/>
+  <circle cx="473" cy="614" r="23" fill="#D1B89A" fill-opacity=".76"/>
+  <text x="362" y="664" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="12" font-weight="600">Blue Meridian</text>
+  <rect x="633" y="578" width="268" height="100" rx="7" fill="url(#poster3)"/>
+  <path d="M633 652c48-35 106-51 153-18 43 31 79 18 115-10v54H633z" fill="#392934" fill-opacity=".82"/>
+  <circle cx="779" cy="612" r="25" fill="#E7C29C" fill-opacity=".78"/>
+  <text x="651" y="664" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="12" font-weight="600">Golden Hour</text>
+  <rect x="922" y="578" width="268" height="100" rx="7" fill="url(#poster4)"/>
+  <path d="M922 652c46-29 103-45 150-17 45 26 79 24 118-10v53H922z" fill="#211F31" fill-opacity=".82"/>
+  <circle cx="1061" cy="611" r="24" fill="#D2AA8F" fill-opacity=".76"/>
+  <text x="940" y="664" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="12" font-weight="600">Midnight Signal</text>
+  <rect x="1015" y="18" width="209" height="28" rx="14" fill="#0E1013" fill-opacity=".88" stroke="#FFFFFF" stroke-opacity=".14"/>
+  <text x="1119.5" y="36" fill="#D0C8C8" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" letter-spacing=".5">PROJECT IMAGE PLACEHOLDER</text>
+</svg>
