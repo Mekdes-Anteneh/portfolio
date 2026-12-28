@@ -852,8 +852,6 @@ function ProjectCard({
   githubUrl,
   demoUrl,
 }) {
-  const projectUrl = demoUrl || githubUrl
-
   return (
     <article className="project-card">
       <div
@@ -907,26 +905,6 @@ function ProjectCard({
               <span>Demo link not provided</span>
             )}
           </div>
-          {projectUrl ? (
-            <a
-              className="button button--primary project-card__button"
-              href={projectUrl}
-              target="_blank"
-              rel="noreferrer"
-            >
-              View Project
-              <span aria-hidden="true">↗</span>
-            </a>
-          ) : (
-            <button
-              className="button button--primary project-card__button"
-              type="button"
-              disabled
-              title="A GitHub repository or live demo link has not been provided"
-            >
-              View Project
-            </button>
-          )}
         </div>
       </div>
     </article>
